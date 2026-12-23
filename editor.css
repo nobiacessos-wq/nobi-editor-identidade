@@ -96,3 +96,4 @@ h2{font-size:13px;font-weight:700;margin:18px 8px 6px;color:#6b675a}
 .copia:hover:not(:disabled){background:#FFFBE8}
 .pe input{height:38px;border:1px solid #d9d0ab;border-radius:7px;padding:0 10px;width:100%}
 .repor.meio{justify-self:center;display:inline;flex:none}
+@media(max-width:900px){.app{grid-template-rows:minmax(0,1fr) 58%}.topo{padding:10px 16px}.versoes{padding:8px 16px 0}.abas{padding:8px 12px 0}.pe{padding:10px 12px;grid-template-columns:1fr 1fr;gap:8px}.pe .exp,.pe .copia,.pe .desc{height:44px;font-size:14px;padding:0 6px}.pe p,.pe .repor.meio{grid-column:1/-1}}
