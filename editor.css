@@ -84,6 +84,9 @@ h2{font-size:13px;font-weight:700;margin:18px 8px 6px;color:#6b675a}
 .versoes button:hover:not(:disabled){color:#222}
 .versoes button:disabled{opacity:.4;cursor:default}
 .versoes button[aria-pressed=true]{color:#222;border-color:#FFD115}
+.segura{position:absolute;left:0;right:0;border:dashed rgba(255,59,31,.75);border-width:1px 0;pointer-events:none}
+.segura span{position:absolute;right:4px;top:3px;font-size:11px;line-height:1;padding:3px 5px;border-radius:4px;background:rgba(255,255,255,.85);color:#b3200b}
+.versoes{gap:14px}
 @font-face{font-family:InstrumentoNobi;src:url('InstrumentSerif-Regular.ttf')}
 @font-face{font-family:SpartanNobi;src:url('LeagueSpartan-VariableFont_wght.ttf');font-weight:100 900}
 :root{color-scheme:light}
